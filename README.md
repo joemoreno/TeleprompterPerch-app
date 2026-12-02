@@ -12,8 +12,10 @@ presentations.
 - **Space** plays and pauses. **Right/Left Arrow** speed it up or slow it
   down. **Down/Up Arrow** move one line ahead or back.
 - Stays on top of other apps and keeps scrolling while you use them.
-- Adjustable width, text size, speed and number of lines; remembers your
-  settings and your last 10 scripts.
+- Sits at the top of the screen, or drag it anywhere; drag it back near the
+  top and it latches on again.
+- Adjustable width (down to a narrow 280 points), text size, speed and number
+  of lines; remembers your settings and your last 10 scripts.
 - An optional stopwatch to time your speech: turn on **Show stopwatch** under
   the gear, then click the time to start or stop it.
 - Comes with 12 famous speeches and poems to practice with.
